@@ -145,6 +145,7 @@ Maintenance review: November 11, 2026. Prices, model versions, and access limits
 **[Mailchimp](https://mailchimp.com)** — Email marketing with AI-powered content creation and send time optimization
 
 **[Klaviyo](https://www.klaviyo.com)** — Advanced segmentation and personalization for e-commerce brands
+- [Poptin](https://www.poptin.com/) - Ecommerce email campaigns, audience segmentation, signup popups and forms. [Claude campaign guide](https://www.poptin.com/blog/send-email-marketing-campaigns-claude-poptin/)
 
 ---
 
